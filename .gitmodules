@@ -6,10 +6,6 @@
 	path = ctrlp.vim
 	url = https://github.com/kien/ctrlp.vim
 	branch = master
-[submodule "syntastic"]
-	path = syntastic
-	url = https://github.com/vim-syntastic/syntastic
-	branch = master
 [submodule "tagbar"]
 ; shows functions in a file, requires exuberant-ctags
 	path = tagbar
