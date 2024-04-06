@@ -96,3 +96,6 @@
 [submodule "neomake"]
 	path = neomake
 	url = https://github.com/neomake/neomake
+[submodule "ale"]
+	path = ale
+	url = https://github.com/dense-analysis/ale
