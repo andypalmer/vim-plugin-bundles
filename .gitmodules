@@ -90,3 +90,6 @@
 [submodule "vim-mundo"]
 	path = vim-mundo
 	url = https://github.com/simnalamburt/vim-mundo.git
+[submodule "vim-elixir"]
+	path = vim-elixir
+	url = https://github.com/elixir-editors/vim-elixir
