@@ -20,10 +20,6 @@
 	path = vim-abolish
 	url = https://github.com/tpope/vim-abolish
 	branch = master
-[submodule "vim-airline"]
-	path = vim-airline
-	url = https://github.com/bling/vim-airline
-	branch = master
 [submodule "vim-coffee-script"]
 	path = vim-coffee-script
 	url = https://github.com/kchmck/vim-coffee-script
@@ -99,3 +95,6 @@
 [submodule "ale"]
 	path = ale
 	url = https://github.com/dense-analysis/ale
+[submodule "lightline.vim"]
+	path = lightline.vim
+	url = https://github.com/itchyny/lightline.vim
